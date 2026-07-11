@@ -1,52 +1,107 @@
-# Visual Identity Designer — Claude Skill
+# 🎨 Visual Identity Designer — Claude Skill
 
-A [Claude Skill](https://docs.claude.com) that builds a professional, precise **visual identity** (brand identity) for a project, startup, or business — logo direction, color system, typography, and application mockups — through a structured 9-stage agency workflow.
+A professional **Claude Skill** that creates a complete visual identity for startups, businesses, and brands through a structured agency-grade workflow.
 
-Unlike generic "make me a logo" prompts, this skill **refuses to design before it interrogates**. It runs a mandatory grilling/interrogation phase to extract real strategic answers (audience, positioning, personality, constraints) before producing a single visual — because a vague brief produces a generic, wrong identity.
+Unlike generic "design me a logo" prompts, this skill **refuses to design before understanding your business**. It begins with a mandatory strategic discovery session to identify your audience, competitors, positioning, brand personality, and constraints before making any design decisions.
 
-## What it produces
+## ✨ Features
 
-The final output is **two polished, professional documents**, not just a chat summary:
+- Mandatory strategic discovery before any design work.
+- Strategy-driven visual direction (Moodboard).
+- 2–3 logo concepts with clear rationale.
+- Complete color system with strategic justification.
+- Typography system supporting both Arabic and English.
+- Real-world brand applications (business cards, app icons, social media, packaging, and more).
+- Professional **Brand Identity Guide** (.docx).
+- Professional **Design Language System** (.docx).
 
-1. **Brand Identity Guide** (دليل الهوية البصرية) — the strategic/narrative document: brand story, personality, logo rationale and usage rules, color palette, typography, imagery style, and application gallery.
-2. **Design Language System** (نظام لغة التصميم) — the technical, implementation-facing companion: color tokens, typography scale, spacing/grid system, component guidance, and light/dark mode variants.
+## 📦 Installation
 
-Both are generated as formatted `.docx` files, in the language you choose (Arabic, English, or bilingual).
+### Recommended (One Command)
 
-## Workflow
-
-| Stage | What happens |
-|---|---|
-| 1. Intake | Captures the project idea/brief and asks which language the final documents should be in |
-| 2. Grilling Phase | Mandatory, structured interrogation — audience, competitors, personality, constraints, decision authority |
-| 3. Strategy Synthesis | A short positioning summary that becomes the north star for every visual decision |
-| 4. Moodboard Direction | Visual reference direction tied to the strategy |
-| 5. Logo Concept | 2-3 distinct logo directions with rationale |
-| 6. Color System | Primary/secondary/neutral palette with strategic rationale |
-| 7. Typography System | Heading/body/accent pairing, with Arabic/Latin harmony if bilingual |
-| 8. Applications | Realistic mockups (app icon, business card, packaging, social, etc.) |
-| 9. Final Deliverables | The two polished documents described above |
-
-## Installation
-
-Download `SKILL.md` into a folder named `visual-identity-designer` inside your Claude Skills directory.
-
-**One command (macOS/Linux):**
 ```bash
-mkdir -p visual-identity-designer && curl -o visual-identity-designer/SKILL.md https://raw.githubusercontent.com/ali4works/visual-identity-designer/main/SKILL.md
+npx skills add -y -g ali4works/visual-identity-designer
 ```
 
-**One command (Windows PowerShell):**
+### Manual Installation
+
+#### Windows (PowerShell)
+
 ```powershell
-New-Item -ItemType Directory -Force -Path visual-identity-designer | Out-Null; iwr https://raw.githubusercontent.com/ali4works/visual-identity-designer/main/SKILL.md -OutFile visual-identity-designer/SKILL.md
+iwr https://raw.githubusercontent.com/ali4works/visual-identity-designer/main/SKILL.md -OutFile SKILL.md
 ```
 
-Then place the `visual-identity-designer` folder wherever your Claude setup loads skills from (e.g. your Claude Skills / project skills directory), and it will trigger automatically whenever you describe a project and ask for a visual/brand identity.
+#### macOS / Linux
 
-## Usage
+```bash
+curl -o SKILL.md https://raw.githubusercontent.com/ali4works/visual-identity-designer/main/SKILL.md
+```
 
-Just attach or describe your project idea and ask for a "visual identity", "brand identity", "logo", or "branding" — the skill takes over from there, asks its questions, and builds out the full workflow above.
+Place the downloaded `SKILL.md` inside a folder named:
 
-## License
+```text
+visual-identity-designer
+```
 
-No license file is included yet — all rights reserved by default. Add an [MIT](https://choosealicense.com/licenses/mit/) or other open-source license if you want others to freely reuse and modify this skill.
+within your Claude Skills directory.
+
+## 🚀 Workflow
+
+| Stage | Description |
+|--------|-------------|
+| 1. Project Intake | Understand the project and choose the document language. |
+| 2. Strategic Discovery | Audience, competitors, positioning, personality, goals, and constraints. |
+| 3. Brand Strategy | Build the strategic foundation for all visual decisions. |
+| 4. Moodboard | Define the visual direction. |
+| 5. Logo Concepts | Generate 2–3 concepts with explanations. |
+| 6. Color System | Create a strategic color palette. |
+| 7. Typography | Select Arabic and/or Latin typography. |
+| 8. Brand Applications | Produce realistic brand applications. |
+| 9. Final Documents | Generate the Brand Identity Guide and Design Language System in Word format. |
+
+## 📄 Deliverables
+
+After completing the workflow, the skill generates two professional Microsoft Word documents:
+
+1. **Brand Identity Guide**
+   - Brand story
+   - Brand personality
+   - Logo rationale
+   - Logo usage guidelines
+   - Color palette
+   - Typography
+   - Visual style
+   - Brand applications
+
+2. **Design Language System**
+   - Design tokens
+   - Color variables
+   - Typography scale
+   - Grid & spacing system
+   - Component guidelines
+   - Light & Dark mode recommendations
+
+Both documents can be generated in **Arabic**, **English**, or **Bilingual**.
+
+## 💡 Usage
+
+Simply describe your project and ask Claude to create a:
+
+- Visual Identity
+- Brand Identity
+- Branding
+- Logo Design
+
+The skill automatically launches the complete workflow and guides you through every stage.
+
+## 🤝 Contributing
+
+Issues, suggestions, and pull requests are welcome.
+
+## ⭐ Support
+
+If you find this project useful, consider giving it a ⭐ on GitHub.
+
+## 📄 License
+
+No license has been added yet. All rights are reserved by default. If you want others to reuse or modify this project, consider adding an MIT or another open-source license.
